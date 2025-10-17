@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>log in page</title>
+    </head>
+    <body>
+        <fieldset style="background-color: #A6CDC6;">
+            <legend style="background-color: #4C7B8B;">personal data</legend>
+            <br>
+            <!-- form code -->
+            <form> 
+                <fieldset style="background-color: #DDA853;">
+                    <legend style="background-color: #4C7B8B; align-content: center; height: 77px;">your name</legend>
+                <div> 
+                    <br><br><br>
+                <!-- first name code -->
+                    <table>
+                        <tr>
+                        <td>
+                            <label for="firstname">first name</label>
+                        </td>
+                        <td>:</td>
+                        <td>
+                            <input type="text" id="firstname" name="firstname" placeholder="ex omar">
+                        </td>
+                        </tr>
+                    <br>
+                <!-- second name code -->
+                        <tr>
+                            <td>
+                                <label for="secondname">second name</label>
+                            </td>
+                            <td>:</td>
+                            <td>
+                                <input type="text" id="secondname" name="secondname" placeholder="ex nawara">
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+    
+                </fieldset> 
+                    <br>
+                <!-- telephone number code -->
+                 <table>
+                    <tr>
+                        <td>
+                            <label for="telephone">phone</label>
+                        </td>
+                        <td>:</td>
+                        <td>
+                            <input type="tel" name="telephone">
+                        </td>
+                    </tr>
+                    <br>
+                    <!-- email code -->
+                     <tr>
+                        <td>
+                            <label for="email">email</label>
+                        </td>
+                        <td>:</td>
+                        <td>
+                            <input type="email" id="email" name="email">
+                        </td>
+                     </tr>
+                        <br>
+                    <!-- password code -->
+                     <tr>
+                        <td>
+                            <label for="password">password</label>
+                        </td>
+                        <td>:</td>
+                        <td>
+                            <input type="password" id="password" name="password">
+                        </td>
+                     </tr>
+                    <br>
+                    <!-- re-password code -->
+                     <tr>
+                        <td>
+                            <label for="re-password">re-password</label>
+                        </td>
+                        <td>:</td>
+                        <td>
+                            <input type="password" id="re-password" name="re-password">
+                        </td>
+                     </tr>
+                </table>
+                <br><br><br>
+                <!-- gender code -->
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">male</label>
+                <br>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">female</label>
+                <br><br><br>
+                <!-- state code -->
+                <input type="checkbox" id="student" name="status" value="student">
+                <label for="student">student</label>
+                <br>
+                <input type="checkbox" id="graduated" name="status" value="graduated">
+                <label for="graduated">graduated</label>
+                <br><br>
+                <!-- select code -->
+                <select name="select">
+                    <optgroup label="group1">
+                        <option value="value1" selected>optipn 1.1</option>
+                    </optgroup>
+                    <optgroup label="group2">
+                        <option value="value2">option 2.1</option>
+                        <option value="value3">option 2.2</option>
+                    </optgroup>
+                    <optgroup label="group3"disabled>
+                        <option value="value4">option 3.1</option>
+                        <option value="value5">option 3.2</option>
+                        <option value="value6">option 3.3</option>
+                    </optgroup>
+                </select>
+                <br>
+                <!-- submit button code "by intut types" -->
+                <input type="image" src="https://ngee-tropics.lbl.gov/wp-content/uploads/sites/16/2017/02/SUBMIT-BUTTON.png" alt="submit" width="100" >
+            </form>
+        </fieldset>
+
+    </body>
+</html>
